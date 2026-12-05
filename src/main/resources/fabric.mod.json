@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "fastrail",
+  "version": "${version}",
+  "name": "FastRail",
+  "description": "Removes the 4 tick right-click delay when placing rails and TNT minecarts, so you can place them instantly.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["fastrail.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
